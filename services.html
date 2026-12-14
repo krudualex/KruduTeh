@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Сервіси KruduTeh: передпродажна перевірка, гарантія 12-24 міс., калькулятор автономності EcoFlow та Anker." />
+  <title>Послуги, гарантія та калькулятор автономності — KruduTeh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="KruduTeh На головну">
+        <span class="logo-mark">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </span>
+        <span class="logo-text">Krudu<span class="accent">Teh</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Головна навігація">
+          <a href="index.html" class="nav-link">Головна</a>
+          <a href="catalog.html" class="nav-link">Каталог</a>
+          <a href="services.html" class="nav-link active">Послуги та гарантія</a>
+          <a href="about.html" class="nav-link">Про нас</a>
+          <a href="contacts.html" class="nav-link">Контакти</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openCompareBtn" title="Порівняння товарів" aria-label="Порівняння товарів">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          <span class="action-label">Порівняння</span>
+          <span class="badge" id="compareCount">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" title="Обране" aria-label="Обране">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="action-label">Обране</span>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" class="icon-btn cart-btn" id="openCartBtn" title="Кошик" aria-label="Кошик">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="action-label">Кошик</span>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Сервісна екосистема KruduTeh</span>
+        <h1>Послуги, гарантія та розрахунок автономності</h1>
+        <p class="page-lead">Ми супроводжуємо клієнта на кожному етапі: від безкоштовного інженерного підбору під задачі до передпродажної діагностики й гарантійної підтримки.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES CARDS -->
+    <section class="section">
+      <div class="container">
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-badge">Безкоштовно</div>
+            <h3>Індивідуальний підбір під бюджет і задачі</h3>
+            <p>Поясніть, для яких програм, поїздок або умов відключень світла потрібен гаджет — інженер KruduTeh порівняє 2–3 оптимальні варіанти без переплати за зайві функції.</p>
+            <ul class="check-list">
+              <li>Розрахунок реальної автономності під ваші прилади</li>
+              <li>Порівняння екосистем iOS / Android / Garmin</li>
+              <li>Консультація в Telegram, Viber або телефоном за 10 хв</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-badge">Включено в замовлення</div>
+            <h3>Передпродажна перевірка та базове налаштування</h3>
+            <p>Кожен пристрій проходить діагностику в нашій лабораторії з фіксацією результатів у чеклісті. За бажанням клієнта виконуємо стартове налаштування.</p>
+            <ul class="check-list">
+              <li>Тест матриці дисплея, сенсора, камер, динаміків та мікрофонів</li>
+              <li>Перевірка стану акумулятора та контролера живлення</li>
+              <li>Оновлення прошивки та базове налаштування «з коробки»</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-badge">12–24 місяці</div>
+            <h3>Гарантійне та післягарантійне обслуговування</h3>
+            <p>Офіційна гарантія KruduTeh діє на всі категорії товарів. У разі гарантійного звернення проводимо швидку діагностику або заміну пристрою.</p>
+            <ul class="check-list">
+              <li>14 днів на обмін або повернення згідно із законодавством</li>
+              <li>Пріоритетний сервіс для постійних клієнтів KruduTeh</li>
+              <li>Післягарантійна діагностика та заміна витратних елементів</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE AUTONOMY CALCULATOR -->
+    <section class="section section-alt" id="autonomyCalculator">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Інженерний інструмент</span>
+            <h2>Калькулятор автономності живлення</h2>
+          </div>
+          <p class="section-subtitle">Оберіть модель накопичувача з каталогу KruduTeh та прилади, які плануєте живити під час вимкнень електроенергії.</p>
+        </div>
+
+        <div class="calc-wrapper">
+          <div class="calc-controls">
+            <div class="calc-block">
+              <label class="calc-label">1. Оберіть джерело живлення:</label>
+              <div class="device-radio-grid" id="calcSourceGroup">
+                <button type="button" class="source-option active" data-source="ecoflow">
+                  <strong>EcoFlow RIVER 2 Pro</strong>
+                  <span>768 Вт·год • Номінал 800 Вт (ККД ~85%)</span>
+                  <span class="price-mini">24 999 ₴</span>
+                </button>
+                <button type="button" class="source-option" data-source="anker">
+                  <strong>Anker PowerCore 737</strong>
+                  <span>86.4 Вт·год (24 000 mAh) • До 140 Вт</span>
+                  <span class="price-mini">5 499 ₴</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-block">
+              <label class="calc-label">2. Оберіть навантаження або прилад:</label>
+              <div class="load-grid" id="calcLoadGroup">
+                <button type="button" class="load-chip active" data-load="router" data-watts="15">
+                  <span>📶 Wi-Fi роутер + ONU</span>
+                  <strong>15 Вт</strong>
+                </button>
+                <button type="button" class="load-chip" data-load="laptop" data-watts="65">
+                  <span>💻 Ноутбук (робота)</span>
+                  <strong>65 Вт</strong>
+                </button>
+                <button type="button" class="load-chip" data-load="smartphone" data-watts="18">
+                  <span>📱 Смартфон (зарядка)</span>
+                  <strong>18 Вт (повний цикл)</strong>
+                </button>
+                <button type="button" class="load-chip" data-load="led" data-watts="10">
+                  <span>💡 LED-лампа освітлення</span>
+                  <strong>10 Вт</strong>
+                </button>
+                <button type="button" class="load-chip" data-load="combo" data-watts="90">
+                  <span>⚡ Роутер + Ноутбук + LED</span>
+                  <strong>90 Вт разом</strong>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-block">
+              <label class="calc-label" for="customWattsRange">3. Або задайте точну потужність споживання: <strong id="customWattsVal" class="accent">15 Вт</strong></label>
+              <input type="range" id="customWattsRange" min="5" max="800" step="5" value="15" class="range-slider" />
+              <div class="range-hints">
+                <span>5 Вт (LED)</span>
+                <span>140 Вт (Макс. Anker 737)</span>
+                <span>800 Вт (Макс. EcoFlow)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-output" id="calcOutputPanel">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERY & PAYMENT -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Логістика та розрахунок</span>
+            <h2>Умови оплати та доставки по Україні</h2>
+          </div>
+        </div>
+
+        <div class="delivery-grid">
+          <div class="delivery-card">
+            <h3>🚚 Нова Пошта (відділення / поштомат / кур'єр)</h3>
+            <p>Відправка в день підтвердження замовлення (при оформленні до 17:00). Термін доставки — 1–2 дні по Україні. Можливий огляд товару перед оплатою.</p>
+          </div>
+          <div class="delivery-card">
+            <h3>📦 Укрпошта Експрес</h3>
+            <p>Доступна доставка у найвіддаленіші населені пункти України. Надійна додаткова захисна упаковка від KruduTeh безкоштовно.</p>
+          </div>
+          <div class="delivery-card">
+            <h3>🏪 Самовивіз із точки видачі (м. Київ)</h3>
+            <p>Безкоштовний самовивіз за адресою: м. Київ, вул. Хрещатик, 22 (Пн–Нд, 09:00–20:00). Перевірка пристрою разом з інженером на місці.</p>
+          </div>
+          <div class="delivery-card">
+            <h3>💳 Зручні способи оплати</h3>
+            <p>Оплата при отриманні (післяплата), онлайн-оплата карткою Visa / Mastercard, Apple Pay / Google Pay або безготівковий рахунок для ФОП та юросіб.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-mark">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </span>
+          <span class="logo-text">Krudu<span class="accent">Teh</span></span>
+        </a>
+        <p class="footer-desc">
+          Інтернет-магазин перевіреної сучасної електроніки та розумних гаджетів. Інженерне тестування перед відправкою, прозорі характеристики, офіційна гарантія та швидка доставка по Україні.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Навігація</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог техніки</a></li>
+          <li><a href="services.html">Послуги та гарантія</a></li>
+          <li><a href="about.html">Про бренд</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Категорії</h4>
+        <ul class="footer-links">
+          <li><a href="catalog.html?cat=smartphones">Смартфони</a></li>
+          <li><a href="catalog.html?cat=audio">Аудіо та навушники</a></li>
+          <li><a href="catalog.html?cat=watches">Смарт-годинники</a></li>
+          <li><a href="catalog.html?cat=power">Живлення та зарядні станції</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Контакти та графік</h4>
+        <ul class="footer-links">
+          <li>Тел: <a href="tel:+380675550199">+38 (067) 555-01-99</a></li>
+          <li>Email: <a href="mailto:krudualex3@gmail.com">krudualex3@gmail.com</a></li>
+          <li>Графік: Пн–Нд, 09:00–20:00</li>
+          <li>м. Київ, вул. Хрещатик, 22 (точка видачі)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright">© Круду Олександр, 2026, krudualex3@gmail.com</p>
+        <p class="footer-note">Промокод на перше замовлення: <span class="code-pill">KRUDU10</span> (−10%)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GLOBAL MODALS & DRAWERS -->
+  <!-- 1. Product Inspector Modal -->
+  <div class="modal-backdrop" id="inspectorModal" aria-hidden="true">
+    <div class="modal-dialog modal-xl" role="dialog" aria-modal="true" aria-labelledby="inspectorTitle">
+      <button type="button" class="modal-close" data-close-modal="inspectorModal" aria-label="Закрити">✕</button>
+      <div id="inspectorBody"></div>
+    </div>
+  </div>
+
+  <!-- 2. Compare Modal -->
+  <div class="modal-backdrop" id="compareModal" aria-hidden="true">
+    <div class="modal-dialog modal-xl" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+      <button type="button" class="modal-close" data-close-modal="compareModal" aria-label="Закрити">✕</button>
+      <div class="modal-header-bar">
+        <div>
+          <span class="eyebrow">Інтерактивний аналіз</span>
+          <h2 id="compareTitle">Порівняння обраних моделей (до 3 пристроїв)</h2>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="clearCompareBtn">Очистити список</button>
+      </div>
+      <div id="compareBody"></div>
+    </div>
+  </div>
+
+  <!-- 3. Wishlist Drawer/Modal -->
+  <div class="modal-backdrop" id="wishlistModal" aria-hidden="true">
+    <div class="modal-dialog modal-md" role="dialog" aria-modal="true" aria-labelledby="wishlistTitle">
+      <button type="button" class="modal-close" data-close-modal="wishlistModal" aria-label="Закрити">✕</button>
+      <div class="modal-header-bar">
+        <div>
+          <span class="eyebrow">Збережені моделі</span>
+          <h2 id="wishlistTitle">Обране</h2>
+        </div>
+      </div>
+      <div id="wishlistBody"></div>
+    </div>
+  </div>
+
+  <!-- 4. Cart Modal -->
+  <div class="modal-backdrop" id="cartModal" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <button type="button" class="modal-close" data-close-modal="cartModal" aria-label="Закрити">✕</button>
+      <div class="modal-header-bar">
+        <div>
+          <span class="eyebrow">Оформлення замовлення</span>
+          <h2 id="cartTitle">Ваш кошик KruduTeh</h2>
+        </div>
+      </div>
+      <div id="cartBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
